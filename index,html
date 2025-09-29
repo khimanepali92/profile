@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="widt, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>khima nepali </title>
+</head>
+
+
+<body>
+    <header>
+        <div class="container">
+            <h1>khima nepali</h1>
+        </div>
+    </header>
+
+    <main>
+        <section class="about">
+            <div class="container">
+                <h2>about me</h2>
+                <p>こんにちは 私は学生 </p>
+            </div>
+        </section>
+    </main>
+
+
+
+</body>
+
+</html>
